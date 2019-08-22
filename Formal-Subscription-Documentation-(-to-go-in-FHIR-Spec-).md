@@ -1,3 +1,23 @@
+---
+TODO
+1. Updates to "Managing Subscriptions and Errors"
+   - Discuss error codes (Extensible Codeable Concept)
+   - Define basic error codes here
+   - Need to discuss eventCount and error detection (insert appropriate examples/workflows)
+ 
+1.  Updates to "Tracking Subscription Notifications"
+   Should define what the AuditEvent looks like
+1.  Updates to "Channels" "REST Hook"
+  `Replace “message” with “notification”
+1.  Updates to "Channels" "WebSockets"
+   Replace “message” with “notification”
+1.  Updates to "Channels" "Email/SMS"
+  ...
+1.  Updates to "Channels" "Messaging"
+  ...
+
+---
+
 <div data-xsi="http://www.w3.org/2001/XMLSchema-instance" data-schemalocation="http://www.w3.org/1999/xhtml ../../schema/fhir-xhtml.xsd" data-xmlns="http://www.w3.org/1999/xhtml">
 
 <span id="subscription-notification"></span>
