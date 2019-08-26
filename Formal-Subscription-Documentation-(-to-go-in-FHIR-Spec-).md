@@ -166,7 +166,7 @@ Examples:
 ### REST Hook
 
 When a topic meets the criteria, the server `POST`s an event
-notification to the nominated URL as shown in the following examples.
+notification to the client's nominated endpoint URL (i.e. to the `Subscription.channel[type=rest-hook].endpoint`) as shown in the following examples.
 Note that the server must append the headers, if any are given, to the
 POST request that it makes to the client.
 
@@ -175,7 +175,7 @@ the subscriber that new results are available:
 
 Request:
 
-`POST to [base] {?_format=[mime-type]}`
+`POST to [client endpoint]`
 
 Request Payload
 
@@ -228,7 +228,7 @@ resource. This provide the subscriber with the id for fetching the data.
 
 Request:
 
-`POST to [base] {?_format=[mime-type]}`
+`POST to [client endpoint]`
 
 Request Payload
 
@@ -292,7 +292,7 @@ a managed eco-system such as a healthcare institution.
 
 Request:
 
-`POST to [base] {?_format=[mime-type]}`
+`POST to [client endpoint]`
 
 Request Payload
 
