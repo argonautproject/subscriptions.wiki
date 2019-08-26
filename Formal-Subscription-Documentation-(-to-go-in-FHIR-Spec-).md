@@ -165,7 +165,7 @@ Examples:
 
 ### REST Hook
 
-When a topic meets the criteria, the server `POST`s an event
+When a topic meets the criteria, the server POSTs an event
 notification to the client's nominated endpoint URL (i.e. to the `Subscription.channel[type=rest-hook].endpoint`) as shown in the following examples.
 Note that the server must append the headers, if any are given, to the
 POST request that it makes to the client.
