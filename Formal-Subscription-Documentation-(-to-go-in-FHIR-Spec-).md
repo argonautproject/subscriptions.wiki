@@ -165,7 +165,7 @@ Examples:
 
 ### REST Hook
 
-When a topic meets the criteria, the server \`POST\`s an event
+When a topic meets the criteria, the server `POST`s an event
 notification to the nominated URL as shown in the following examples.
 Note that the server must append the headers, if any are given, to the
 POST request that it makes to the client.
