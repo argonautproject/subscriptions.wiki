@@ -175,7 +175,7 @@ the subscriber that new results are available:
 
 Request:
 
-`POST to [base]/Subscription`
+`POST to [base] {?_format=[mime-type]}`
 
 Request Payload
 
@@ -228,7 +228,7 @@ resource. This provide the subscriber with the id for fetching the data.
 
 Request:
 
-`POST to [base]/Subscription`
+`POST to [base] {?_format=[mime-type]}`
 
 Request Payload
 
@@ -292,7 +292,7 @@ a managed eco-system such as a healthcare institution.
 
 Request:
 
-`POST to [base]/Subscription`
+`POST to [base] {?_format=[mime-type]}`
 
 Request Payload
 
