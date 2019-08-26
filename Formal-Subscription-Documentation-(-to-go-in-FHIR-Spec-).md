@@ -170,8 +170,6 @@ notification to the nominated URL as shown in the following examples.
 Note that the server must append the headers, if any are given, to the
 POST request that it makes to the client.
 
-:
-
 This example uses an event notification with an empty payload to alert
 the subscriber that new results are available:
 
